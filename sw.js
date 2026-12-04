@@ -1,5 +1,5 @@
-const CACHE_NAME = "co-cache-v2";
-const APP_SHELL = ["CO.html"];
+const CACHE_NAME = "co-cache-v3";
+const APP_SHELL = ["./", "CO.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", function(event){
   self.skipWaiting();
@@ -36,7 +36,7 @@ self.addEventListener("fetch", function(event){
           caches.open(CACHE_NAME).then(function(cache){ cache.put(req, resClone); });
         }
         return res;
-      }).catch(function(){ return cached; });
+      }).catch(function(){ return cached || (req.mode==="navigate" ? caches.match("CO.html") : undefined); });
       return cached || networkFetch;
     })
   );
