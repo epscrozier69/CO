@@ -115,3 +115,11 @@ Prérequis : ouvrir l'application une première fois depuis son adresse **https*
 - **iPhone / iPad (Safari)** : Partager → « Sur l'écran d'accueil ».
 
 Une fois installée, l'application s'ouvre en plein écran avec son icône. Les données restent enregistrées sur l'appareil : pensez à utiliser la sauvegarde JSON régulièrement.
+
+### Préparer le hors connexion
+
+1. Avec du réseau, ouvrir https://epscrozier69.github.io/CO/ et attendre quelques secondes.
+2. Fermer puis rouvrir l'application (toujours avec du réseau).
+3. Vérifier : activer le mode avion et ouvrir l'application depuis son icône.
+
+Faire cette vérification avant le premier cours sur le terrain. Les données restent propres à l'adresse et au navigateur utilisés : un fichier `CO.html` ouvert directement ne partage pas les données de l'application installée (passer par la sauvegarde JSON). Effacer les données du navigateur efface aussi les données et le mode hors ligne.
